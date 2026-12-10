@@ -32,3 +32,5 @@ After Pages is enabled, pushes to `main` automatically publish the site. A custo
 ## Source
 
 Migrated from the last published portfolio source, commit `17246703260416f8a2068614a36b00a4cd75b17f`. Content and design are preserved; social metadata and the canonical link target the intended GitHub Pages address.
+
+Research entry refined on December 10, 2026 using the instructor announcement supplied by the user. It describes upcoming supervised research and the program’s scope; it does not attribute previous students’ publications or a selected project to Pablo.
